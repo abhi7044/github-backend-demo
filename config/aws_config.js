@@ -6,4 +6,4 @@ const s3 = new S3Client({
     region: "ap-south-1",
 });
 
-module.exports = { s3, S3_BUCKET };
+module.exports = { s3, S3_BUCKET };i
